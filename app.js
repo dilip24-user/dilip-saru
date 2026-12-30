@@ -166,10 +166,31 @@ if(config.gallery.length) {
 }
 function notify(message) {clearTimeout(noticeTimeout); $('#notice').textContent = message; $('#notice').hidden = false; noticeTimeout = setTimeout(() => $('#notice').hidden = true,5000);}
 if(config.audio) {
- audio = new Audio(config.audio); audio.loop = true; audio.volume = 0.32; audio.preload = 'metadata'; $('#music').hidden = false;
- $('#music').addEventListener('click',async () => {try {if(audio.paused) await audio.play(); else audio.pause();} catch {notify(copy[lang].audioError);} musicLabel();});
- audio.addEventListener('error',() => {audio.pause();musicLabel();notify(copy[lang].audioError);});
+ audio = new Audio(config.audio); audio.loop = true; audio.volume = 0.32; audio.preload = 'auto'; audio.autoplay = true; $('#music').hidden = false;
+ // Try immediately; browsers that require a gesture retry on the first tap or key.
+ const gestures = ['pointerup','touchend','click','keydown'];
+ function stopAutoStart() {gestures.forEach(type => document.removeEventListener(type,startOnInteraction,true));}
+ async function tryAutoStart() {
+  if(document.hidden || !audio.paused) return;
+  try {await audio.play(); stopAutoStart();} catch { /* Keep the music control available when autoplay is blocked. */ }
+  musicLabel();
+ }
+ function startOnInteraction(event) {
+  if(event.target instanceof Element && event.target.closest('#music')) return;
+  if(event.type === 'keydown' && (event.ctrlKey || event.metaKey || event.altKey)) return;
+  void tryAutoStart();
+ }
+ gestures.forEach(type => document.addEventListener(type,startOnInteraction,{capture:true,passive:true}));
+ $('#music').addEventListener('click',async () => {
+  stopAutoStart();
+  try {if(audio.paused) await audio.play(); else audio.pause();} catch {notify(copy[lang].audioError);}
+  musicLabel();
+ });
+ audio.addEventListener('playing',()=>{stopAutoStart();musicLabel();});
+ audio.addEventListener('pause',musicLabel);
+ audio.addEventListener('error',() => {audio.pause();stopAutoStart();musicLabel();notify(copy[lang].audioError);});
  document.addEventListener('visibilitychange',() => {if(document.hidden) {audio.pause();musicLabel();}});
+ void tryAutoStart();
 }
 function utc(date) {return date.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');}
 function escapeICS(value) {return value.replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,');}

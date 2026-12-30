@@ -371,3 +371,11 @@ body.opened .cover{padding-bottom:10px}
 @media(max-width:600px){.scroll-cue{bottom:72px;font-size:12px;padding-inline:13px}}
 @media(prefers-reduced-motion:reduce){.scroll-cue{transition:none;transform:translateX(-50%)}.scroll-cue.is-visible svg{animation:none}}
 @media print{.scroll-cue{display:none!important}}
+
+/* One fixed paper layer also works on iOS, where fixed body backgrounds may scroll. */
+.invitation-paper{display:none}
+body.opened{background:var(--wine)}
+body.opened .invitation-paper{display:block;position:fixed;inset:0;z-index:0;pointer-events:none;background:var(--wine) url('assets/reference-cover-restored.png') center bottom/max(2400px,300vw) auto no-repeat}
+body.opened main{position:relative;z-index:1}
+body.opened #invitation.printed-heritage>.section{background-color:transparent;background-image:none}
+@media print{body.opened .invitation-paper{display:none}}
