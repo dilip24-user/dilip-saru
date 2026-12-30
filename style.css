@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+:root{--wine:#490e26;--wine-deep:#300c1c;--gold:#d3b88b;--ivory:#fcfaf6;--ink:#391e2a;--muted:#76636c;--serif:'Poppins',sans-serif;--nepali:'Poppins',sans-serif;--sans:'Poppins',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--ivory);color:var(--ink);font:400 21px/1.75 var(--nepali);-webkit-font-smoothing:antialiased}html[lang=en] body{font:400 18px/1.8 var(--sans)}[hidden]{display:none!important}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer;touch-action:manipulation}a{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}.topbar{position:absolute;top:0;left:0;width:100%;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:25px 5%;color:var(--gold)}.monogram{text-decoration:none;font:400 28px var(--serif);letter-spacing:.05em}.monogram span{font-size:21px;font-style:italic;padding-inline:5px}.tools{display:flex;gap:12px;align-items:center}.language{display:flex;gap:3px;padding:4px;background:#ffffff0a;border:1px solid #d3b88b40;border-radius:40px}.language button{min-height:44px;border:0;border-radius:32px;background:none;color:#efddc1;font:500 17px/1.5 var(--nepali);padding:8px 17px}.language button[aria-pressed=true]{background:#f0e4d0;color:var(--wine)}#music{font:500 16px var(--sans);padding:12px;border:1px solid #d3b88b50;border-radius:30px;background:transparent;color:var(--gold)}
+.cover{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:115px 30px 35px;background:radial-gradient(ellipse at 50% 20%,#612339,var(--wine) 65%,#380c20);color:#f4e9d6;position:relative;overflow:hidden}.cover:before,.cover:after{content:'';position:absolute;top:12%;bottom:12%;width:1px;background:linear-gradient(transparent,#d3b88b25,transparent);pointer-events:none}.cover:before{left:6%}.cover:after{right:6%}.card-scene{perspective:1700px;width:min(100%,620px)}.card-leaf{position:relative;text-align:center;padding:45px 34px 38px;border:1px solid #d3b88b4d;border-radius:280px 280px 12px 12px;background:linear-gradient(180deg,#ffffff04,transparent);transform-origin:left center;transition:transform .95s cubic-bezier(.25,.65,.25,1),opacity .75s;backface-visibility:hidden}.card-leaf.opening{transform:rotateY(-103deg);opacity:0}.corner{display:none}.blessing{font-size:18px;line-height:1.6;margin:0 0 14px;color:var(--gold)}.ganesh{display:block;width:94px;height:auto;margin:0 auto 22px}.eyebrow{font-size:18px;line-height:1.5;font-weight:400;margin:0 0 18px;color:#947345}html[lang=en] .eyebrow{font:500 15px/1.6 var(--sans);letter-spacing:.12em;text-transform:uppercase}.cover .eyebrow{color:var(--gold);margin-bottom:7px}h1{font:400 30px/1.5 var(--nepali);margin:0 0 24px;color:#f2e5d2}html[lang=en] h1{font:400 24px/1.5 var(--serif)}.couple{display:flex;align-items:center;justify-content:center;gap:22px;font:400 clamp(62px,8vw,86px)/1.2 var(--nepali);color:#fff7e9;letter-spacing:-.025em}.amp{font:italic 400 44px/1 var(--serif);color:var(--gold);letter-spacing:0}html[lang=en] .couple{font:400 clamp(62px,8vw,92px)/1.2 var(--serif);letter-spacing:-.06em}.latin-names{font:400 27px/1.5 var(--serif);margin:20px 0 25px;color:#e3cda9}.ornament{display:flex;align-items:center;gap:15px;width:90px;margin:0 auto 24px;color:var(--gold);font-size:11px}.ornament:before,.ornament:after{content:'';height:1px;background:currentColor;flex:1;opacity:.5}.cover-date{font-size:26px;line-height:1.5;margin:0 0 8px;color:#fff1da}.cover-gregorian{font-size:19px;line-height:1.5;color:#d8c6b7;margin:0 0 30px}.open-button{display:inline-flex;align-items:center;justify-content:center;gap:22px;min-height:58px;padding:14px 30px;border:1px solid #e4ceaa;border-radius:50px;background:#eee0c8;color:var(--wine);font-size:21px;line-height:1.5;box-shadow:0 8px 30px #23071920;transition:background .2s,transform .2s}.open-button:hover{background:#fff1dd;transform:translateY(-2px)}.cover-foot{font-size:17px;text-align:center;margin:25px 0 0;color:#dac6b6;line-height:1.6}html[lang=en] .cover-foot{font:400 16px/1.6 var(--sans)}
+.section{text-align:center;padding:100px 30px}.section h2{font:400 clamp(36px,4vw,48px)/1.5 var(--nepali);margin:0 auto 28px;letter-spacing:-.025em}html[lang=en] .section h2{font:400 clamp(39px,5vw,60px)/1.2 var(--serif);letter-spacing:-.04em}.welcome{max-width:860px;margin:auto}.welcome .ornament{margin-bottom:30px}.invitation-copy{max-width:580px;margin:auto;font-size:22px;line-height:1.9;color:var(--muted)}html[lang=en] .invitation-copy{font:400 19px/1.9 var(--sans)}.signature{font-size:37px;margin:35px 0 0}.signature i{font:italic 32px var(--serif);color:#a4855e;margin:0 12px}html[lang=en] .signature{font:400 38px var(--serif)}#portrait{max-width:480px;margin:50px auto 0}#portrait img{width:100%;display:block;border-radius:240px 240px 16px 16px}.countdown-section{background:#f2ece5;padding-block:55px;border:0}.countdown{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,40px);margin:27px auto 0;max-width:670px}.countdown div{min-width:50px}.countdown strong{font:400 clamp(40px,7vw,64px)/1.2 var(--sans);letter-spacing:-.05em;font-variant-numeric:tabular-nums}.countdown span{display:block;font-size:18px;color:var(--muted);margin-top:8px}html[lang=en] .countdown span{font-size:15px}.countdown b{font:400 26px var(--sans);color:#bca58b;margin-bottom:35px}.timezone{font-size:17px;color:var(--muted);line-height:1.6;margin:25px 0 0}html[lang=en] .timezone{font-size:15px}.events{max-width:1150px;margin:auto}.event-date{font-size:21px;color:var(--muted);margin:0 0 45px}html[lang=en] .event-date{font-size:18px}.date-divider{padding:0 10px;color:#bda58a}.events-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.event-card{padding:42px 30px 23px;background:white;border:1px solid #e9e0d8;border-radius:22px;box-shadow:0 18px 60px #43122605}.event-symbol{font:400 37px var(--serif);color:#aa8859;margin-bottom:18px}.event-card .eyebrow{font-size:18px;margin-bottom:12px}html[lang=en] .event-card .eyebrow{font-size:14px}.event-card h3{font:400 36px/1.4 var(--nepali);margin:0 0 15px}html[lang=en] .event-card h3{font:400 37px/1.25 var(--serif)}.event-time{font-size:25px;line-height:1.5;margin:0}html[lang=en] .event-time{font:500 23px/1.5 var(--sans)}.thin-rule{height:1px;width:42px;background:#d5bea0;margin:30px auto}.event-card h4{font-size:26px;line-height:1.5;font-weight:500;margin:0 0 8px}html[lang=en] .event-card h4{font:500 23px/1.5 var(--sans)}.event-card p[data-address]{font-size:20px;color:var(--muted);line-height:1.6;margin:0 0 30px}html[lang=en] .event-card p[data-address]{font-size:17px}.map-button{display:block;max-width:290px;margin:auto;text-decoration:none;padding:13px 20px;border:1px solid var(--wine);border-radius:40px;background:var(--wine);color:white;font-size:21px;line-height:1.6;transition:background .2s,transform .2s}.map-button:hover{background:#6c263f;transform:translateY(-2px)}html[lang=en] .map-button{font:500 17px/1.8 var(--sans)}.calendar-button{display:inline-block;border:0;background:none;color:var(--ink);padding:15px 10px;min-height:50px;font-size:19px;text-decoration:underline;text-decoration-color:#ccbcae;text-underline-offset:6px}html[lang=en] .calendar-button{font:400 16px/1.8 var(--sans)}.families{background:var(--wine);color:#f7ecde;position:relative}.families .eyebrow{color:var(--gold)}.families-grid{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:40px;max-width:930px;margin:45px auto 0}.family-label{font-size:19px;color:var(--gold);margin:0 0 20px}.families-grid [data-parents] p{font-size:26px;line-height:1.6;margin:8px 0}html[lang=en] .families-grid [data-parents] p{font:400 25px/1.6 var(--serif)}html[lang=en] .family-label{font:500 15px var(--sans);letter-spacing:.04em}.family-flower{font-size:18px;color:var(--gold)}footer{background:var(--wine-deep);color:#dfcdb9;padding-block:50px 35px!important}footer>img{margin-bottom:16px}footer>p{margin:8px}.footer-names{font-size:43px;color:#fff0dd}html[lang=en] .footer-names{font:400 45px var(--serif)}.footer-date{font-size:20px}footer .calendar-button{color:var(--gold);margin-top:16px}.optional-section{max-width:1000px;margin:auto}#story-copy{white-space:pre-line}#gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}#gallery-grid img{width:100%;height:340px;object-fit:cover;border-radius:18px}.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}.skip-link{position:fixed;top:-100px;left:10px;z-index:50;padding:12px;background:var(--ivory)}.skip-link:focus{top:10px}.notice{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--wine-deep);color:var(--ivory);padding:15px 22px;border:1px solid var(--gold);border-radius:18px;font-size:18px;z-index:30;width:max-content;max-width:90%;text-align:center}.noscript{padding:25px}body.opened .cover{min-height:auto;padding:110px 24px 30px}body.opened .card-scene{display:none}body.opened .cover-foot{margin:0}body.opened .cover:before,body.opened .cover:after{display:none}
+@media(max-width:600px){.topbar{padding:20px 22px}.cover{padding:105px 19px 30px;justify-content:flex-start}.card-leaf{padding:40px 20px 32px;border-radius:190px 190px 12px 12px}.ganesh{width:80px;margin-bottom:20px}.blessing{font-size:17px}.couple{font-size:65px;gap:14px}.amp{font-size:36px}html[lang=en] .couple{font-size:62px;gap:14px}.latin-names{font-size:26px;margin-top:17px}.cover-date{font-size:26px}.cover-gregorian{font-size:19px}.cover-foot{font-size:17px;padding-inline:10px}.open-button{font-size:21px;padding:13px 24px}.section{padding:72px 24px}.welcome h2{font-size:36px}.invitation-copy{font-size:22px}.events-grid{grid-template-columns:1fr;gap:24px}.event-card{padding:35px 24px 20px}.event-card h3{font-size:35px}.event-date{display:flex;flex-wrap:wrap;justify-content:center;gap:0 4px}.families-grid{grid-template-columns:1fr;gap:28px;margin-top:35px}.families-grid [data-parents] p{font-size:26px}.family-flower{font-size:15px}.family-label{margin-bottom:12px}.countdown-section{padding:42px 20px}.countdown{gap:13px}.countdown span{font-size:18px}.countdown b{font-size:22px}.tools{gap:6px}.language button{padding:8px 13px}#music{padding:10px;font-size:14px}html[lang=en] h1{font-size:22px}html[lang=en] .cover-date{font-size:23px}html[lang=en] .cover-gregorian{font-size:17px}html[lang=en] .open-button{font-size:18px}html[lang=en] .section h2{font-size:40px}html[lang=en] .event-card h3{font-size:35px}}
+@media(max-width:360px){.card-leaf{padding-inline:14px}.couple{font-size:57px}html[lang=en] .couple{font-size:52px;gap:11px}.open-button{font-size:20px;padding-inline:20px}.cover-gregorian{font-size:18px}.countdown{gap:9px}.countdown strong{font-size:36px}.countdown div{min-width:43px}.section{padding-inline:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media print{.topbar,.cover,.calendar-button,.map-button,.countdown-section{display:none!important}#invitation[hidden]{display:block!important}.reveal{opacity:1;transform:none}.section{padding:20px}.events-grid{grid-template-columns:1fr 1fr}body,.families,footer{background:white;color:black}.event-card{break-inside:avoid}.families h2,.families-grid [data-parents] p,footer p{color:black}}
+
+html[lang=en] .couple{font-size:clamp(54px,7vw,78px);letter-spacing:-.055em}
+@media(max-width:600px){html[lang=en] .couple{font-size:50px;gap:12px}.amp{font-size:32px}}
+@media(max-width:360px){html[lang=en] .couple{font-size:42px;gap:9px}.amp{font-size:28px}}
+/* Original botanical and lotus details, kept away from invitation text. */
+.cover-botanical{position:absolute;width:clamp(115px,19vw,270px);height:auto;opacity:.5;pointer-events:none;z-index:0}.botanical-left{left:1%;bottom:6%;transform:rotate(-12deg)}.botanical-right{right:1%;top:10%;transform:rotate(168deg)}.card-scene,.cover-foot{position:relative;z-index:1}.card-leaf:before{content:'';position:absolute;inset:10px;border:1px solid #d3b88b20;border-radius:inherit;pointer-events:none}.lotus-divider{display:block;width:190px;height:auto;margin:0 auto 27px;opacity:.9}.inner-divider{width:210px;margin-block:0 30px}.welcome{position:relative}.welcome:before{content:'';position:absolute;top:35px;left:50%;width:180px;height:180px;transform:translateX(-50%);background:url('assets/mandala.svg') center/contain no-repeat;opacity:.09;pointer-events:none}.countdown-section{position:relative;overflow:hidden}.countdown-section:before,.countdown-section:after{content:'';position:absolute;width:250px;height:250px;top:50%;background:url('assets/mandala.svg') center/contain no-repeat;opacity:.2;pointer-events:none}.countdown-section:before{left:-150px;transform:translateY(-50%)}.countdown-section:after{right:-150px;transform:translateY(-50%)}.countdown-section>*{position:relative;z-index:1}.event-symbol svg{display:block;width:55px;height:55px;margin:auto}.event-card{position:relative;overflow:hidden}.event-card:before{content:'';position:absolute;top:-90px;right:-90px;width:180px;height:180px;background:url('assets/mandala.svg') center/contain no-repeat;opacity:.15;pointer-events:none}.families{overflow:hidden}.families:before,.families:after{content:'';position:absolute;top:50%;width:250px;height:400px;background:url('assets/botanical.svg?v=layout-5') center/contain no-repeat;opacity:.18;pointer-events:none}.families:before{left:-105px;transform:translateY(-50%)}.families:after{right:-105px;transform:translateY(-50%) rotate(180deg)}.families>*{position:relative;z-index:1}.family-flower{width:50px;height:50px;background:url('assets/mandala.svg') center/contain no-repeat;font-size:0}body.opened .cover-botanical{display:none}footer{position:relative}footer:before{content:'';position:absolute;top:0;left:20%;right:20%;height:1px;background:linear-gradient(90deg,transparent,#d3b88b70,transparent)}
+@media(max-width:600px){.cover-botanical{width:135px;opacity:.38}.botanical-left{left:-55px;bottom:4%;transform:rotate(-10deg)}.botanical-right{right:-55px;top:12%;transform:rotate(170deg)}.lotus-divider{width:160px;margin-bottom:25px}.inner-divider{width:190px}.countdown-section:before{left:-185px}.countdown-section:after{right:-185px}.families:before{left:-160px}.families:after{right:-160px}.family-flower{width:44px;height:44px;margin:auto}}
+/* Traditional floral invitation cover inspired by the supplied card. */
+.heritage-cover{padding:110px 40px 35px;background-color:var(--wine);background-image:radial-gradient(ellipse at 50% 35%,#65263c55,transparent 70%),repeating-linear-gradient(45deg,#d3b88b02 0px,#d3b88b02 1px,transparent 1px,transparent 6px)}.heritage-cover .card-scene{width:min(100%,800px)}.heritage-cover .card-leaf{border-radius:240px 240px 4px 4px;padding:38px 36px 32px;background:transparent;isolation:isolate}.heritage-cover .card-leaf:before{inset:10px;border-radius:inherit}.heritage-cover .cover-botanical{width:clamp(180px,26vw,340px);top:105px;bottom:auto;opacity:.88;z-index:2}.heritage-cover .botanical-left{left:max(calc(50% - 420px),16px);transform:none}.heritage-cover .botanical-right{right:max(calc(50% - 420px),16px);transform:scaleX(-1)}.heritage-cover .blessing{margin-bottom:8px}.heritage-cover .ganesh{width:85px;margin-bottom:10px}.heritage-cover .eyebrow{margin-bottom:4px}.heritage-cover h1{color:var(--gold);font-size:29px;margin-bottom:15px}.heritage-cover .couple{font-size:76px;color:#edcf91}.heritage-cover .latin-names{margin:10px 0 16px;font-size:24px;color:var(--gold)}.cover-family-scene{display:grid;grid-template-columns:1fr 220px 1fr;align-items:center;gap:14px;margin:4px auto 24px;max-width:680px}.wedding-couple-art{width:100%;height:270px;object-fit:contain;filter:drop-shadow(0 8px 12px #1c061433)}.cover-family{font-size:19px;color:#ead3ae;line-height:1.7}.cover-family-label{font-size:17px;color:var(--gold);margin:0 0 13px}.cover-family [data-parents] p{margin:7px 0}.heritage-cover .lotus-divider{margin-bottom:18px;width:190px}.heritage-cover .cover-gregorian{margin-bottom:22px}.heritage-cover .open-button{background:transparent;color:#f0d8ae;border-color:#d3b88b80}.heritage-cover .open-button:hover{background:#d3b88b15}html[lang=en] .cover-family{font-size:16px;line-height:1.7}html[lang=en] .cover-family-label{font-size:15px}html[lang=en] .heritage-cover .couple{font-size:70px}.heritage-cover .cover-foot{margin-top:22px}
+@media(max-width:600px){.heritage-cover{padding:100px 18px 28px}.heritage-cover .card-leaf{padding:40px 18px 28px;border-radius:170px 170px 3px 3px}.heritage-cover .cover-botanical{width:165px;top:97px;opacity:.85}.heritage-cover .botanical-left{left:4px}.heritage-cover .botanical-right{right:4px}.heritage-cover .blessing{font-size:16px}.heritage-cover .ganesh{width:72px;margin-bottom:15px}.heritage-cover .eyebrow{font-size:17px}.heritage-cover h1{font-size:26px;margin-bottom:17px}.heritage-cover .couple{font-size:57px;gap:12px}.heritage-cover .amp{font-size:28px}.heritage-cover .latin-names{font-size:22px;margin:12px 0 10px}.cover-family-scene{grid-template-columns:1fr 1fr;gap:14px 17px;margin:0 auto 24px}.wedding-couple-art{grid-column:1/-1;grid-row:1;width:185px;height:250px;margin:auto}.cover-family{font-size:18px}.cover-family-label{font-size:17px;margin-bottom:6px}.cover-family [data-parents] p{margin:4px 0}.heritage-cover .cover-date{font-size:25px}.heritage-cover .cover-gregorian{font-size:18px}.heritage-cover .open-button{font-size:20px;padding-inline:22px}html[lang=en] .heritage-cover .couple{font-size:49px}html[lang=en] .heritage-cover h1{font-size:20px}html[lang=en] .cover-family{font-size:15px}}
+@media(max-width:360px){.heritage-cover .cover-botanical{width:145px}.heritage-cover .card-leaf{padding-inline:15px}.heritage-cover .couple{font-size:48px;gap:8px}html[lang=en] .heritage-cover .couple{font-size:41px}.cover-family{font-size:17px}.heritage-cover .cover-gregorian{font-size:16px}.heritage-cover .open-button{font-size:18px}.wedding-couple-art{height:230px;width:170px}}
+/* A decorated inner invitation: garlands, gold arches and floral panels. */
+#invitation{position:relative;background-color:var(--ivory);background-image:radial-gradient(#b5966610 .75px,transparent .75px);background-size:14px 14px}.welcome{max-width:960px;padding-top:185px;padding-bottom:100px;isolation:isolate}.celebration-garland{position:absolute;top:0;left:5%;width:90%;height:140px;object-fit:contain;opacity:.85;pointer-events:none}.welcome:before{top:155px;width:310px;height:310px;opacity:.11;animation:mandala-turn 140s linear infinite}.welcome:after{content:'';position:absolute;inset:140px 11% 45px;border:1px solid #b596663b;border-radius:240px 240px 16px 16px;z-index:-1;pointer-events:none}.welcome h2,.welcome .eyebrow,.invitation-copy,.signature{position:relative;z-index:1}.welcome .invitation-copy{max-width:590px;padding:0 28px}.welcome .signature{color:#7b3349}.countdown-section{background:linear-gradient(120deg,#f1e6d7,#f8f1e8 45%,#eee0ce);border-block:1px solid #b5966640}.countdown-section:before,.countdown-section:after{width:350px;height:350px;opacity:.32}.countdown-section:before{left:-195px;animation:mandala-left 120s linear infinite}.countdown-section:after{right:-195px;animation:mandala-left 120s linear infinite reverse}.events{position:relative;padding-top:90px}.events>.eyebrow{display:inline-block;padding:9px 30px;border-block:1px solid #b5966645;position:relative}.events-grid{position:relative;padding-top:15px}.events-grid:before{content:'';position:absolute;top:0;bottom:15px;left:50%;width:1px;background:linear-gradient(transparent,#b5966670,transparent)}.event-card{border-color:#b5966670;background:linear-gradient(150deg,#fffdf9,#faf3e8);box-shadow:0 20px 60px #4910260a;padding-top:50px}.event-card:before{background-image:url('assets/floral-corner.svg');width:175px;height:160px;top:0;left:0;right:auto;opacity:.45}.event-card:after{content:'';position:absolute;width:175px;height:160px;bottom:0;right:0;transform:rotate(180deg);background:url('assets/floral-corner.svg') center/contain no-repeat;opacity:.3;pointer-events:none}.event-card>*{position:relative;z-index:1}.event-symbol{width:86px;height:86px;border:1px solid #b5966655;border-radius:50%;display:grid;place-items:center;margin:0 auto 25px;background:#f7ead766;box-shadow:0 0 0 8px #b5966608}.event-card .thin-rule{width:85px;background:linear-gradient(90deg,transparent,#b59666,transparent)}.families{background:radial-gradient(ellipse at center,#65263c,var(--wine) 75%);border-top:1px solid #b59666}.families:before,.families:after{width:310px;height:480px;opacity:.33}.family-lotus{display:block;width:210px;height:45px;margin:0 auto 25px}.families-grid>div{border-block:1px solid #d3b88b40;padding:25px 10px}.family-flower{width:65px;height:65px;animation:mandala-turn 100s linear infinite}.families h2{color:#f3dbb4}footer{background-image:radial-gradient(ellipse at 50% 0,#7b334924,transparent 70%)}footer:after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:230px;height:80px;background:url('assets/mandala.svg') center top/230px auto no-repeat;opacity:.12;pointer-events:none}
+#petal-layer{position:fixed;inset:0;z-index:25;pointer-events:none;overflow:hidden;contain:strict}.rose-petal{position:absolute;top:-35px;left:var(--x);width:var(--size);height:calc(var(--size)*1.3);animation:petal-fall var(--duration) var(--delay) linear infinite;will-change:transform}.rose-petal i{display:block;width:100%;height:100%;border-radius:85% 12% 75% 35%;background:radial-gradient(ellipse at 30% 25%,#ef8a9a,#b94062 55%,#7e2441);box-shadow:inset 1px 1px 2px #ffc1c580,0 2px 4px #49102614;animation:petal-sway var(--sway) ease-in-out infinite alternate;opacity:.74}.rose-petal:nth-child(3n) i{background:radial-gradient(ellipse at 30% 25%,#f4b0b7,#d97589 65%,#ba4e6b);opacity:.7}.rose-petal:nth-child(5n) i{opacity:.5}#petal-layer.paused .rose-petal,#petal-layer.paused .rose-petal i{animation-play-state:paused}#petal-toggle,#music{position:fixed;right:20px;z-index:45;display:block;width:auto;max-width:220px;min-height:45px;border:1px solid #d3b88b80;border-radius:30px;padding:10px 17px;font:500 15px/1.6 var(--nepali);background:#3d1125f5;color:#f4e2c7;box-shadow:0 4px 25px #300c1c20;backdrop-filter:blur(10px)}#music{bottom:20px}#petal-toggle{bottom:78px}html[lang=en] #petal-toggle,html[lang=en] #music{font:500 13px/1.6 var(--sans)}#petal-toggle:hover,#music:hover{background:#6b2d45}footer{padding-bottom:150px!important}
+@keyframes petal-fall{0%{transform:translate3d(0,-30px,0) rotate(0deg);opacity:0}8%{opacity:1}90%{opacity:1}100%{transform:translate3d(var(--drift),calc(100dvh + 80px),0) rotate(var(--spin));opacity:0}}
+@keyframes petal-sway{from{transform:translateX(-12px) rotateY(0deg) rotate(-25deg)}to{transform:translateX(12px) rotateY(50deg) rotate(30deg)}}
+@keyframes mandala-turn{to{transform:translateX(-50%) rotate(360deg)}}
+@keyframes mandala-left{from{transform:translateY(-50%) rotate(0)}to{transform:translateY(-50%) rotate(360deg)}}
+@media(max-width:600px){.welcome{padding-top:145px;padding-bottom:85px}.celebration-garland{width:calc(100% + 100px);left:-50px;top:0;height:105px}.welcome:after{inset:110px 15px 35px;border-radius:180px 180px 12px 12px}.welcome:before{top:150px;width:255px;height:255px}.welcome .invitation-copy{padding:0 11px}.welcome h2{font-size:32px}.events-grid{padding-top:0;gap:32px}.events-grid:before{top:-10px;bottom:-10px}.event-card{padding-top:40px}.families-grid>div{width:100%;padding:22px 8px}.families-grid{gap:22px}.families:before{left:-185px}.families:after{right:-185px}.countdown-section:before{left:-255px}.countdown-section:after{right:-255px}.rose-petal:nth-child(n+23){display:none}#petal-toggle,#music{right:12px;padding:9px 14px;font-size:14px}#music{bottom:14px}#petal-toggle{bottom:66px}.family-lotus{width:180px}}
+@media(prefers-reduced-motion:reduce){#petal-layer,#petal-toggle{display:none!important}}
+@media print{#petal-layer,#petal-toggle,#music,.celebration-garland{display:none!important}}
+/* Contain the wider hanging garland on narrow screens. */
+.welcome{overflow:hidden}
+
+/* Ornamental Devanagari only for the couple's Nepali names. */
+[data-person][lang="ne"],#secondary-names[lang="ne"]{font-family:'Yatra One','Poppins',sans-serif!important;font-weight:400;letter-spacing:0;font-synthesis:none}
+.couple [data-person][lang="ne"]{display:inline-block;line-height:1.45;text-shadow:0 2px 14px #d3b88b15}
+.signature [data-person][lang="ne"],.footer-names [data-person][lang="ne"]{font-size:1.15em}
+#secondary-names[lang="ne"]{font-size:28px;line-height:1.6}
+@media(max-width:600px){.heritage-cover .couple:has([data-person][lang="ne"]){font-size:61px;gap:12px}#secondary-names[lang="ne"]{font-size:27px}}
+@media(max-width:360px){.heritage-cover .couple:has([data-person][lang="ne"]){font-size:51px;gap:8px}}
+/* Gold-printed traditional interior, based on the supplied invitation card. */
+#invitation.printed-heritage{background-color:var(--wine);background-image:radial-gradient(ellipse at 50% 8%,#79344b35,transparent 55%),repeating-linear-gradient(28deg,#d3b88b03 0 1px,transparent 1px 5px);color:#ecd5af;padding-inline:65px;isolation:isolate}
+#invitation.printed-heritage:before,#invitation.printed-heritage:after{content:'';position:absolute;top:20px;bottom:20px;width:34px;background:url('assets/heritage-border.svg') center top/34px 68px repeat-y;opacity:.85;pointer-events:none;z-index:3}
+#invitation.printed-heritage:before{left:17px}#invitation.printed-heritage:after{right:17px;transform:scaleX(-1)}
+.printed-heritage .section{position:relative}.printed-heritage .welcome{padding-top:95px;padding-bottom:55px;overflow:hidden}.printed-heritage .celebration-garland{display:none}.printed-heritage .welcome:before{content:none;font:400 250px/1.1 'Yatra One','Poppins',sans-serif;top:80px;left:-12px;width:250px;height:300px;transform:rotate(-18deg);background:none;color:var(--gold);opacity:.11;animation:none;z-index:0}.printed-heritage .welcome:after{display:none}.printed-heritage .eyebrow,.printed-heritage .welcome .eyebrow{color:var(--gold)}.printed-heritage h2,.printed-heritage h3,.printed-heritage h4{color:#f3dbaa}.printed-heritage .invitation-copy,.printed-heritage .event-date,.printed-heritage .event-card p[data-address],.printed-heritage .timezone{color:#dcc6ab}.printed-heritage .welcome .signature{color:#efce91}.puja-engraving{display:block;width:min(100%,510px);height:auto;max-height:310px;object-fit:contain;margin:40px auto 0;position:relative;z-index:1}.printed-heritage .countdown-section{background:linear-gradient(100deg,#300c1c66,#651d3640,#300c1c66);border-block:1px solid #d3b88b45;border-radius:0;color:#f4d9a9}.printed-heritage .countdown strong{color:#f4d9a9}.printed-heritage .countdown span,.printed-heritage .countdown b{color:#d3b88b}.printed-heritage .countdown-section:before,.printed-heritage .countdown-section:after{opacity:.09}.printed-heritage .events>.eyebrow{border-color:#d3b88b55}.printed-heritage .event-card{background:#300c1c2e;border:1px solid #d3b88b65;border-radius:3px;box-shadow:none}.printed-heritage .event-card:before,.printed-heritage .event-card:after{display:none}.printed-heritage .events-grid:before{background:linear-gradient(transparent,#d3b88b65,transparent)}.printed-heritage .event-symbol{color:#d3b88b;background:transparent;border-color:#d3b88b50;box-shadow:0 0 0 7px #d3b88b07}.printed-heritage .event-time{color:#efd5aa}.printed-heritage .map-button{color:#3b1023;background:#e4c799;border-color:#e4c799}.printed-heritage .map-button:hover{background:#f0dcb9}.printed-heritage .calendar-button{color:#dfc39b;text-decoration-color:#d3b88b70}.printed-heritage .families{background:transparent;border-top:1px solid #d3b88b45}.printed-heritage .families:before,.printed-heritage .families:after{opacity:.14}.printed-heritage .families-grid>div{border-color:#d3b88b45}.printed-heritage .families-grid [data-parents] p{color:#efdab9}.printed-heritage footer{background:transparent;border-top:1px solid #d3b88b35}.printed-heritage footer:before{display:none}.printed-heritage footer:after{opacity:.08}.printed-heritage .footer-names{color:#f1d39f}.printed-heritage #story-copy{color:#ecd5af}
+@media(max-width:600px){#invitation.printed-heritage{padding-inline:30px}#invitation.printed-heritage:before,#invitation.printed-heritage:after{width:18px;background-size:18px 36px;top:12px;bottom:12px}#invitation.printed-heritage:before{left:6px}#invitation.printed-heritage:after{right:6px}.printed-heritage .section{padding-inline:8px}.printed-heritage .welcome{padding-top:65px;padding-bottom:40px}.printed-heritage .welcome h2{font-size:30px}html[lang=en] .printed-heritage .welcome h2{font-size:33px}.printed-heritage .welcome .invitation-copy{padding:0;font-size:20px}html[lang=en] .printed-heritage .welcome .invitation-copy{font-size:18px}.printed-heritage .welcome:before{font-size:190px;left:-25px;top:65px}.puja-engraving{max-height:220px;margin-top:30px}.printed-heritage .countdown{gap:8px}.printed-heritage .countdown strong{font-size:36px}.printed-heritage .countdown div{min-width:40px}.printed-heritage .countdown span{font-size:16px}html[lang=en] .printed-heritage .countdown span{font-size:13px}.printed-heritage .event-card{padding-inline:16px}.printed-heritage .section h2{font-size:32px}html[lang=en] .printed-heritage .section h2{font-size:34px}.printed-heritage .event-card h3{font-size:30px}.printed-heritage .event-card h4{font-size:23px}.printed-heritage .families-grid [data-parents] p{font-size:23px}.printed-heritage .countdown b{font-size:18px}}
+@media(max-width:360px){#invitation.printed-heritage{padding-inline:26px}.printed-heritage .countdown{gap:5px}.printed-heritage .countdown strong{font-size:30px}.printed-heritage .countdown div{min-width:34px}.printed-heritage .event-card{padding-inline:12px}.printed-heritage .event-card h4{font-size:21px}}
+@media print{#invitation.printed-heritage{background:white;color:#361724}.printed-heritage h2,.printed-heritage h3,.printed-heritage h4,.printed-heritage .invitation-copy,.printed-heritage .event-date,.printed-heritage .event-time,.printed-heritage .event-card p[data-address]{color:#361724}}
+#invitation.printed-heritage{background-size:auto,6px 6px;background-repeat:no-repeat,repeat}
+/* AMS Aakash headings and Aakriti body lettering, rendered from the real fonts.
+   Only outlined text artwork is shipped; original Unicode is always retained. */
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.font-word{display:inline-block;position:relative;white-space:nowrap;font-family:'Poppins',sans-serif;font-weight:400;line-height:inherit;text-shadow:none}
+.font-mask{display:inline-block;background:currentColor;mask-image:var(--lettering-url);mask-repeat:no-repeat;mask-position:center;mask-size:contain;-webkit-mask-image:var(--lettering-url);-webkit-mask-repeat:no-repeat;-webkit-mask-position:center;-webkit-mask-size:contain}
+.font-body{font-size:1.18em}.font-title{font-size:1em}
+#secondary-names:has(.font-title){font-family:'Poppins',sans-serif!important}
+.heritage-cover .couple:has(.font-title){font-size:54px!important;gap:18px;flex-wrap:nowrap}
+.heritage-cover .couple [data-person]{min-width:0}
+.printed-heritage .welcome h2:has(.font-title){line-height:1.7}
+@media(max-width:600px){.heritage-cover .couple:has(.font-title){font-size:44px!important;gap:10px}.font-body{font-size:1.12em}.language .font-body{font-size:1em}}
+@media(max-width:360px){.heritage-cover .couple:has(.font-title){font-size:37px!important;gap:8px}}
+@media print{.font-mask{background:#361724!important}}
+.font-body{font-size:1.5em}.eyebrow .font-title{font-size:1.16em}
+@media(max-width:600px){.font-body{font-size:1.5em}.language .font-body{font-size:1.3em}}
+
+/* The cover uses the same gold-printed frame as the inner invitation. */
+.heritage-cover{padding:100px 22px 30px;background-color:var(--wine);background-image:radial-gradient(ellipse at 50% 8%,#79344b35,transparent 55%),repeating-linear-gradient(28deg,#d3b88b03 0 1px,transparent 1px 5px);background-size:auto,6px 6px;background-repeat:no-repeat,repeat}
+.heritage-cover:before,.heritage-cover:after{display:none}
+.heritage-cover .card-scene{width:min(100%,800px)}
+.heritage-cover .card-leaf{padding:45px 55px 40px;border:0;border-radius:0;box-shadow:none;background:transparent;overflow:hidden}
+.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{content:'';position:absolute;inset:auto;top:0;bottom:0;width:34px;border:0;border-radius:0;outline:0;background:url('assets/heritage-border.svg') center top/34px 68px repeat-y;opacity:.85;pointer-events:none;z-index:2}
+.heritage-cover .card-leaf:before{left:0}.heritage-cover .card-leaf:after{right:0;transform:scaleX(-1)}
+.cover-ganesh-watermark{position:absolute;top:25px;left:30px;width:280px;height:auto;opacity:.13;transform:rotate(-12deg);pointer-events:none;z-index:-1}
+.printed-heritage .welcome:before{content:none;display:none}
+@media(max-width:600px){.heritage-cover{padding:95px 6px 25px}.heritage-cover .card-leaf{padding:32px 26px 30px;border-radius:0}.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{width:18px;background-size:18px 36px}.cover-ganesh-watermark{top:28px;left:7px;width:205px;opacity:.12}.heritage-cover .cover-foot{padding-inline:22px}}
+@media(max-width:360px){.heritage-cover .card-leaf{padding-inline:24px}.cover-ganesh-watermark{width:180px}}
+@media(max-width:600px){.cover-family{align-self:start}}
+
+/* Restored photographic reference: exact source motif and calligraphic symbol.
+   Tile only the edge strips so the artwork keeps its original proportions. */
+.heritage-cover .card-leaf{background:var(--wine);padding:44px 72px 40px}
+.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{width:7%;background-image:url('assets/reference-cover-restored.png');background-size:1428.57143% auto;background-repeat:repeat-y;opacity:1}
+.heritage-cover .card-leaf:before{background-position:left top}
+.heritage-cover .card-leaf:after{background-position:right top;transform:none}
+.cover-reference-art{position:absolute;inset:0;z-index:-1;pointer-events:none;background:url('assets/reference-cover-restored.png') center top/100% auto no-repeat;clip-path:inset(0 8% 0 8%)}
+@media(max-width:600px){.heritage-cover .card-leaf{padding:32px 33px 30px}.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{width:7%;background-size:1428.57143% auto}}
+@media(max-width:360px){.heritage-cover .card-leaf{padding-inline:29px}}
+.heritage-cover .card-leaf{background-image:url('assets/reference-cover-restored.png');background-position:center bottom;background-size:300% auto;background-repeat:no-repeat}
+.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{width:8%;background-size:1250% auto}
+@media(max-width:600px){.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{width:8%;background-size:1250% auto}}
+/* Restore the earlier geometric border while retaining the new reference artwork. */
+.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{width:34px;background-image:url('assets/heritage-border.svg');background-size:34px 68px;background-repeat:repeat-y;opacity:.85}
+.heritage-cover .card-leaf:before{background-position:center top}
+.heritage-cover .card-leaf:after{background-position:center top;transform:scaleX(-1)}
+@media(max-width:600px){.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{width:18px;background-size:18px 36px}}
+/* Aakriti numerals have a shorter glyph height; match the English counter visually. */
+html[lang="ne"] .printed-heritage .countdown{display:flex;gap:clamp(12px,3vw,40px);max-width:670px;align-items:center;margin-top:27px}
+html[lang="ne"] .printed-heritage .countdown>b{display:block}
+html[lang="ne"] .printed-heritage .countdown>div{min-width:50px;padding:0;border:0;background:none;border-radius:0}
+html[lang="ne"] .printed-heritage .countdown strong{display:block;font-size:90px;line-height:.86;letter-spacing:0;white-space:nowrap}
+html[lang="ne"] .printed-heritage .countdown strong .font-word,
+html[lang="ne"] .printed-heritage .countdown strong .font-mask{display:inline-block;font-size:inherit;line-height:1;margin:0;vertical-align:baseline}
+html[lang="ne"] .printed-heritage .countdown>div>span{display:block;font-size:18px;line-height:1.7;margin-top:8px}
+html[lang="ne"] .printed-heritage .countdown>div>span .font-word{display:inline-block;font-size:1.45em;line-height:1;margin:0}
+html[lang="ne"] .printed-heritage .countdown>div>span .font-mask{display:inline-block;font-size:inherit;line-height:1;margin:0}
+@media(max-width:600px){html[lang="ne"] .printed-heritage .countdown{gap:8px}html[lang="ne"] .printed-heritage .countdown strong{font-size:56px}html[lang="ne"] .printed-heritage .countdown>div{min-width:40px}html[lang="ne"] .printed-heritage .countdown>div>span{font-size:16px}}
+@media(max-width:360px){html[lang="ne"] .printed-heritage .countdown{gap:5px}html[lang="ne"] .printed-heritage .countdown strong{font-size:48px}html[lang="ne"] .printed-heritage .countdown>div{min-width:34px}html[lang="ne"] .printed-heritage .countdown>div>span{font-size:14px}}
+
+/* Supplied Shubha Biwaha calligraphy emblem, with its kalash and flourishes. */
+#cover-title.wedding-emblem-heading{display:block;width:100%;max-width:360px;line-height:1;margin:15px auto 27px}
+#wedding-emblem{display:block;width:100%;height:auto;max-height:230px;object-fit:contain}
+@media(max-width:600px){#cover-title.wedding-emblem-heading{max-width:290px;margin:14px auto 25px}#wedding-emblem{max-height:200px}}
+/* Ananda Fanko 2 for Nepali headings; AMS Aakash names and Aakriti body remain. */
+.font-title[data-font="ananda-fanko-2"]{font-size:1.5em;font-style:normal;letter-spacing:0}
+.eyebrow .font-title[data-font="ananda-fanko-2"],.family-label .font-title[data-font="ananda-fanko-2"],.cover-family-label .font-title[data-font="ananda-fanko-2"]{font-size:1.65em}
+.printed-heritage h2:has([data-font="ananda-fanko-2"]){line-height:1.7}
+.printed-heritage h3:has([data-font="ananda-fanko-2"]),.printed-heritage h4:has([data-font="ananda-fanko-2"]){line-height:1.6}
+
+/* Wedding-garland monogram: a gentle floral sway, with no orbiting rings. */
+.monogram{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:5px;width:110px;height:62px;flex:none;letter-spacing:.02em;color:var(--gold);padding-bottom:9px}
+.monogram span{padding:0;font-style:normal;font-size:inherit}
+.monogram .monogram-letter{font:400 27px/1 var(--serif);animation:monogram-glow 6s ease-in-out infinite}
+.monogram .monogram-letter:last-child{animation-delay:2s}
+.monogram .monogram-amp{font:italic 19px/1 Georgia,serif;opacity:.85}
+.monogram-garland{position:absolute;inset:-6px -5px;width:calc(100% + 10px);height:80px;pointer-events:none;transform-origin:50% 8%;animation:garland-sway 7s ease-in-out infinite}
+@keyframes garland-sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes monogram-glow{0%,100%{text-shadow:0 0 0 #d3b88b00}50%{text-shadow:0 0 12px #d3b88b65}}
+/* Use the original emblem's silhouette, tinted to the heading gold. */
+#cover-title.wedding-emblem-heading{position:relative;color:var(--gold)}
+#cover-title.wedding-emblem-heading:before{content:'';position:absolute;inset:0;background:currentColor;mask:url('assets/shubha-biwaha-emblem.png') center/contain no-repeat;-webkit-mask:url('assets/shubha-biwaha-emblem.png') center/contain no-repeat;pointer-events:none}
+#wedding-emblem{opacity:0}
+/* A modest increase to both names, in either language. */
+.heritage-cover .couple:has(.font-title){font-size:61px!important}
+html[lang=en] .heritage-cover .couple{font-size:78px}
+.signature [data-person],.footer-names [data-person]{zoom:1.1}
+@media(max-width:600px){.heritage-cover .couple:has(.font-title){font-size:50px!important}html[lang=en] .heritage-cover .couple{font-size:55px}}
+@media(max-width:360px){.monogram{width:94px}.heritage-cover .couple:has(.font-title){font-size:42px!important}html[lang=en] .heritage-cover .couple{font-size:46px}}
+@media(prefers-reduced-motion:reduce){.monogram *,.monogram-orbit:after{animation:none!important}.monogram:hover{transform:none}}
+
+/* Cultural ceremony emblems and an auspicious interior ornament. */
+.printed-heritage .event-symbol{width:112px;height:112px;border:0;border-radius:0;background:none;box-shadow:none;margin-bottom:24px}
+.event-symbol img{display:block;width:100%;height:100%;object-fit:contain}
+.cover-family-scene{grid-template-columns:1fr 260px 1fr}
+.wedding-couple-art{width:260px;max-width:100%;height:390px;filter:none}
+.auspicious-ornament{display:flex;align-items:center;justify-content:center;gap:22px;margin:40px auto 8px;max-width:380px;color:var(--gold)}
+.auspicious-ornament img{width:86px;height:86px;flex:none}
+.auspicious-ornament>span{height:1px;flex:1;background:linear-gradient(90deg,transparent,#d3b88b75)}
+.auspicious-ornament>span:last-child{transform:scaleX(-1)}
+@media(max-width:600px){.cover-family-scene{grid-template-columns:1fr 1fr}.wedding-couple-art{width:250px;height:375px;margin:10px auto 18px}.printed-heritage .event-symbol{width:96px;height:96px}.auspicious-ornament{gap:16px;margin-top:30px}.auspicious-ornament img{width:72px;height:72px}}
+@media(prefers-reduced-motion:reduce){.monogram-garland,.monogram .monogram-letter{animation:none!important}}
+
+/* Exact Betterlett / Nortica outlined lettering for this personal invitation. */
+.font-latin{max-width:100%;line-height:1;vertical-align:baseline;font-size:inherit;letter-spacing:0}
+.font-latin .font-mask{display:inline-block;height:auto;max-width:100%;vertical-align:baseline}
+.heritage-cover .latin-names:has(.font-betterlett){font-size:42px;line-height:1.25;margin:12px 0 24px}
+html[lang=en] .heritage-cover .couple{font-size:78px;gap:16px;letter-spacing:0}
+html[lang=en] .couple .amp{font:italic 30px Georgia,serif}
+html[lang=en] .section h2:has(.font-nortica){line-height:1.4;letter-spacing:0}
+html[lang=en] .event-card h3:has(.font-nortica),html[lang=en] .event-card h4:has(.font-nortica){line-height:1.5;font-weight:400;letter-spacing:0}
+html[lang=en] .family-label,html[lang=en] .cover-family-label{font-size:24px;line-height:1.3;letter-spacing:0}
+.family-flower{animation:none!important;width:75px;height:40px;object-fit:contain;background:none}
+/* A clear, high-contrast invitation action without decorative stars. */
+.heritage-cover .open-button{min-height:66px;min-width:245px;padding:17px 28px;background:#e4cba3;color:#3b1023;border:1px solid #f2e0c3;font-weight:500;box-shadow:0 5px 20px #20071350;animation:invitation-pulse 3.5s ease-in-out infinite}
+.heritage-cover .open-button:hover{background:#f1dfbf;color:#300c1c;box-shadow:0 8px 30px #20071360;transform:translateY(-2px)}
+.heritage-cover .open-button:active{transform:translateY(1px)}
+@keyframes invitation-pulse{0%,100%{box-shadow:0 5px 20px #20071350,0 0 0 0 #d3b88b25}50%{box-shadow:0 5px 25px #20071350,0 0 0 7px #d3b88b08}}
+@media(max-width:600px){html[lang=en] .heritage-cover .couple{font-size:60px;gap:10px}.heritage-cover .latin-names:has(.font-betterlett){font-size:38px}html[lang=en] .cover-family-label{font-size:21px}.heritage-cover .open-button{min-width:230px;font-size:21px}html[lang=en] .heritage-cover .open-button{font-size:18px}}
+@media(max-width:360px){html[lang=en] .heritage-cover .couple{font-size:49px}.heritage-cover .open-button{min-width:210px}.heritage-cover .latin-names:has(.font-betterlett){font-size:34px}}
+@media(prefers-reduced-motion:reduce){.heritage-cover .open-button{animation:none}}
+
+/* One language for cover names; family details belong inside. */
+.cover-family-scene{display:block;margin:24px auto;max-width:300px}
+.wedding-couple-art{display:block;margin:0 auto}
+html[lang=en] .family-label{white-space:nowrap}
+.font-latin .font-mask{vertical-align:var(--lettering-baseline,baseline)}
+
+/* A softly faded watercolor backdrop, behind all invitation text. */
+.inner-couple-watermark{position:absolute;top:140px;right:3%;width:min(80%,680px);height:850px;background:url('assets/inner-couple-watercolor.png') center/contain no-repeat;opacity:.075;mix-blend-mode:luminosity;mask-image:radial-gradient(ellipse at 50% 48%,#000 22%,transparent 72%);-webkit-mask-image:radial-gradient(ellipse at 50% 48%,#000 22%,transparent 72%);pointer-events:none;z-index:0}
+.printed-heritage>.section{z-index:1}
+@media(max-width:600px){.inner-couple-watermark{top:230px;right:0;width:100%;height:700px;opacity:.065}}
+
+.monogram-garland{object-fit:contain;inset:-9px -5px;width:calc(100% + 10px);height:86px}
+.monogram .monogram-letter{font-size:24px}
+.monogram .monogram-amp{font-size:17px}
+
+/* Keep the calligraphic background in the upper corner, clear of the title. */
+.cover-reference-art{inset:auto;left:0;top:0;width:180px;height:180px;background-position:left top;background-size:300px auto;clip-path:inset(0 0 0 25px);opacity:.4;mask-image:linear-gradient(#000 72%,transparent);-webkit-mask-image:linear-gradient(#000 72%,transparent)}
+/* Joined hands below the initials, rather than a frame around them. */
+.monogram{height:64px;padding-bottom:23px}
+.monogram-hands{position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);width:100px;height:35px;object-fit:contain;pointer-events:none}
+.monogram .monogram-letter{animation:none}
+.joined-hands-divider{display:flex;align-items:center;gap:20px;max-width:400px;margin:0 auto 45px;color:var(--gold)}
+.joined-hands-divider img{width:170px;height:90px;object-fit:contain;flex:none;opacity:.85}
+.joined-hands-divider span{height:1px;flex:1;background:linear-gradient(90deg,transparent,#d3b88b55)}
+.joined-hands-divider span:last-child{transform:scaleX(-1)}
+.inner-couple-watermark{left:50%;right:auto;transform:translateX(-50%);background-image:url('assets/inner-couple-personalized.png');background-position:center;mask-image:radial-gradient(ellipse,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse,#000 30%,transparent 75%)}
+@media(max-width:600px){.inner-couple-watermark{left:50%;right:auto;width:100%}.joined-hands-divider{gap:14px;margin-bottom:30px}.joined-hands-divider img{width:140px;height:75px}}
+
+.monogram-hands{filter:brightness(1.2)}
+.joined-hands-divider img{filter:brightness(1.2);opacity:.95}
+
+/* User-selected event emblems, matched in antique gold on transparent grounds. */
+.printed-heritage .event-symbol{width:140px;height:140px;margin:0 auto 24px}
+.event-symbol img{object-fit:contain}
+@media(max-width:600px){.printed-heritage .event-symbol{width:124px;height:124px}}
+
+/* A viewport-fixed inner illustration, independent of scrolling sections. */
+.inner-couple-watermark{position:fixed;top:50%;left:50%;right:auto;width:min(80vw,680px);height:min(86svh,850px);transform:translate(-50%,-50%);background-position:center;pointer-events:none}
+/* Cropped from the same illustration: faces above the joined-hands emblem. */
+.topbar{padding-block:12px}
+.monogram{width:112px;height:76px;padding:0;display:block}
+.monogram-faces{position:absolute;top:0;left:50%;transform:translateX(-50%);display:block;width:98px;height:56px;overflow:hidden;mask-image:linear-gradient(#000 70%,transparent 100%);-webkit-mask-image:linear-gradient(#000 70%,transparent 100%)}
+.monogram-faces img{position:absolute;width:150px;max-width:none;height:225px;left:-23px;top:-8px;object-fit:contain}
+.monogram-hands{bottom:0;width:92px;height:29px}
+html[lang=ne] .heritage-cover [data-i18n="warm"]{font-size:25px;margin-top:8px;margin-bottom:12px}
+@media(max-width:600px){.inner-couple-watermark{width:100vw;height:82svh;top:50%;left:50%}html[lang=ne] .heritage-cover [data-i18n="warm"]{font-size:22px}}
+
+.monogram-faces{height:48px;mask-image:linear-gradient(#000 82%,transparent);-webkit-mask-image:linear-gradient(#000 82%,transparent)}
+.monogram-hands{height:25px}
+
+/* One unified portrait-and-hands emblem, with consistent gold linework. */
+.monogram{width:116px;height:76px;display:flex;align-items:center;justify-content:center;padding:0}
+.wedding-emblem-logo{display:block;width:116px;height:80px;object-fit:contain;pointer-events:none}
+@media(max-width:360px){.monogram{width:102px}.wedding-emblem-logo{width:102px;height:76px}}
+
+.monogram{width:124px;height:80px}
+.wedding-emblem-logo{width:124px;height:86px;filter:brightness(1.25)}
+@media(max-width:360px){.monogram{width:108px}.wedding-emblem-logo{width:108px;height:80px}}
+
+/* One continuous paper surface from the header through the family dedication. */
+.heritage-cover{background:var(--wine) url('assets/reference-cover-restored.png') center bottom/max(2400px,300vw) auto no-repeat;padding-bottom:72px}
+.heritage-cover .card-leaf{background:transparent}
+.heritage-cover .card-leaf:before,.heritage-cover .card-leaf:after{display:none}
+.heritage-cover:before,.heritage-cover:after{content:'';display:block;position:absolute;top:0;bottom:0;width:34px;height:auto;background:url('assets/heritage-border.svg') center top/34px 68px repeat-y;opacity:.65;pointer-events:none;z-index:2;mask-image:linear-gradient(transparent,#000 65px,#000 calc(100% - 65px),transparent);-webkit-mask-image:linear-gradient(transparent,#000 65px,#000 calc(100% - 65px),transparent)}
+.heritage-cover:before{left:max(22px,calc(50% - 400px))}
+.heritage-cover:after{left:auto;right:max(22px,calc(50% - 400px));transform:scaleX(-1)}
+body:not(.opened) .topbar{width:min(calc(100% - 44px),800px);left:0;right:0;margin-inline:auto;transform:none;padding:12px 48px;background:none;border:0;box-shadow:none}
+.heritage-cover .cover-foot{width:min(100%,680px);margin:4px auto 0;padding:0 48px 18px;background:none;border:0;color:#dac6b6}
+.cover-reference-art{mask-image:radial-gradient(ellipse at 48% 44%,#000 45%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse at 48% 44%,#000 45%,transparent 78%)}
+body.opened .heritage-cover:before,body.opened .heritage-cover:after{display:none}
+@media(max-width:600px){.heritage-cover:before,.heritage-cover:after{width:18px;background-size:18px 36px;opacity:.6}.heritage-cover:before{left:6px}.heritage-cover:after{right:6px}body:not(.opened) .topbar{width:calc(100% - 12px);padding-inline:26px}.heritage-cover .cover-foot{padding:0 28px 18px;margin-top:2px}}
+
+/* The opened invitation shares one viewport-wide paper surface. */
+body.opened{background:var(--wine) url('assets/reference-cover-restored.png') center bottom/max(2400px,300vw) auto no-repeat fixed}
+body.opened .heritage-cover,body.opened #invitation.printed-heritage{background:transparent}
+body.opened #invitation.printed-heritage:before,body.opened #invitation.printed-heritage:after{display:none}
+body.opened:before,body.opened:after{content:'';position:fixed;top:0;bottom:0;width:34px;background:url('assets/heritage-border.svg') center top/34px 68px repeat-y;opacity:.6;pointer-events:none;z-index:3;mask-image:linear-gradient(transparent,#000 55px,#000 calc(100% - 55px),transparent);-webkit-mask-image:linear-gradient(transparent,#000 55px,#000 calc(100% - 55px),transparent)}
+body.opened:before{left:17px}
+body.opened:after{right:17px;transform:scaleX(-1)}
+body.opened .topbar{padding-inline:65px;background:none;border:0;box-shadow:none}
+.printed-heritage .countdown-section,.printed-heritage .families,.printed-heritage footer{background:transparent;border:0;box-shadow:none}
+.printed-heritage .families-grid>div{border:0}
+/* Slightly smaller language control. */
+.language{padding:3px;gap:2px}
+.language button{font-size:16px;min-height:42px;padding:7px 15px}
+@media(max-width:600px){body.opened:before,body.opened:after{width:18px;background-size:18px 36px;opacity:.55}body.opened:before{left:6px}body.opened:after{right:6px}body.opened .topbar{padding-inline:30px}.language button{padding:7px 12px}}
+
+/* A visible return action at the end of the invitation. */
+.printed-heritage #close-card{display:inline-flex;align-items:center;justify-content:center;gap:13px;max-width:100%;min-height:58px;margin-top:28px;padding:14px 25px;border:1px solid #d3b88bb3;border-radius:40px;background:#d3b88b14;color:#efdab9;font:400 19px/1.6 var(--nepali);text-decoration:none;box-shadow:0 4px 18px #20071328;transition:background .2s,transform .2s,border-color .2s}
+.printed-heritage #close-card svg{flex:none}
+.printed-heritage #close-card .back-label{min-width:0;line-height:1.6}
+.printed-heritage #close-card:hover{background:#d3b88b26;border-color:var(--gold);transform:translateY(-2px)}
+.printed-heritage #close-card:active{transform:translateY(1px)}
+html[lang=en] .printed-heritage #close-card{font:500 16px/1.6 var(--sans)}
+@media(max-width:600px){.printed-heritage #close-card{font-size:18px;padding:13px 18px;gap:10px}}
+@media(prefers-reduced-motion:reduce){.printed-heritage #close-card{transition:none}.printed-heritage #close-card:hover,.printed-heritage #close-card:active{transform:none}}
+
+/* Formal family invitation wording, using the existing type and ornaments. */
+.invitation-invocation{font-size:18px;line-height:1.9;color:var(--gold);margin:0 auto 34px}
+.welcome .invitation-copy{max-width:650px}
+.invitation-person{margin:36px auto 0;max-width:650px}
+.invitation-person .signature{font-size:54px;line-height:1.4;margin:0 0 16px}
+html[lang=en] .invitation-person .signature{font-size:66px;line-height:1.35}
+.invitation-relation{margin:0 0 12px;font-size:20px}
+.invitation-parents{font-size:23px;line-height:1.8;color:#efdab9}
+.invitation-parents p{margin:3px 0}
+html[lang=en] .invitation-parents{font:400 20px/1.7 var(--sans)}
+.invitation-and{font-size:26px;margin:25px auto 0}
+.invitation-person+.inner-divider{margin:38px auto 28px}
+.invitation-details{max-width:620px;margin:auto}
+.invitation-details p{margin:5px 0}
+.invitation-date{font-size:25px;color:var(--gold)}
+.invitation-gregorian{font-size:19px;color:#dcc6ab}
+.invitation-event{margin:23px auto;font-size:22px;line-height:1.8}
+.invitation-event .eyebrow{font-size:19px;margin-bottom:6px}
+.invitation-details .timezone{margin-top:24px}
+.invitation-closing{max-width:650px;font-size:22px;line-height:1.9;color:#dcc6ab;margin:32px auto 0}
+html[lang=en] .invitation-closing{font:400 19px/1.9 var(--sans)}
+@media(max-width:600px){.invitation-invocation{font-size:15px;margin-bottom:27px}.invitation-person{margin-top:28px}.invitation-person .signature{font-size:46px}html[lang=en] .invitation-person .signature{font-size:56px}.invitation-parents{font-size:20px}html[lang=en] .invitation-parents{font-size:18px}.invitation-event{font-size:20px}.invitation-date{font-size:23px}.invitation-gregorian{font-size:17px}.invitation-closing{font-size:20px}}
+
+/* One supplied Ganesh motif, repeated in the invitation's muted antique gold. */
+.cover-reference-art{left:-8px;top:0;width:145px;height:180px;clip-path:none;background:var(--gold);background-image:none;opacity:.14;mask:url('assets/ganesh-antique-gold.png') center/contain no-repeat;-webkit-mask:url('assets/ganesh-antique-gold.png') center/contain no-repeat}
+.heritage-cover .ganesh{width:85px;height:104px;object-fit:contain;margin-bottom:15px}
+.footer-ganesh{display:block;width:76px;height:94px;object-fit:contain;margin:0 auto 22px}
+@media(max-width:600px){.heritage-cover .ganesh{width:76px;height:94px}.cover-reference-art{left:-8px;width:110px;height:140px;opacity:.12}}
+
+/* Calligraphic corner motif and a slightly larger closing blessing. */
+.cover-reference-art{mask-image:url('assets/ganesh-calligraphic-gold.png');-webkit-mask-image:url('assets/ganesh-calligraphic-gold.png');width:145px;height:185px;opacity:.18}
+.footer-ganesh{width:98px;height:121px}
+@media(max-width:600px){.cover-reference-art{width:110px;height:145px;opacity:.16}}
+
+/* Slightly enlarge the calligraphic Ganesh in the cover corner. */
+.cover-reference-art{width:174px;height:222px}
+@media(max-width:600px){.cover-reference-art{width:132px;height:174px}}
+
+/* A more prominent calligraphic Ganesh in the cover margin. */
+.cover-reference-art{width:230px;height:300px}
+@media(max-width:600px){.cover-reference-art{width:168px;height:224px}}
+
+/* Original couple portrait with softly feathered edges against the card. */
+.wedding-couple-art.cover-couple-photo{width:310px;height:440px;object-fit:cover;object-position:50% 56%;border-radius:145px 145px 20px 20px;filter:saturate(.88) contrast(.98);mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 7%,#000 86%,transparent);mask-composite:intersect;-webkit-mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 7%,#000 86%,transparent);-webkit-mask-composite:source-in}
+.invitation-person .signature{font-size:48px}html[lang=en] .invitation-person .signature{font-size:58px}
+@media(max-width:600px){.wedding-couple-art.cover-couple-photo{width:280px;height:410px}.invitation-person .signature{font-size:35px}html[lang=en] .invitation-person .signature{font-size:42px}}
+
+/* Transparent couple portrait and a quiet opening ornament. */
+.wedding-couple-art.cover-couple-cutout{width:310px;height:465px;max-width:100%;object-fit:contain;filter:none;margin:10px auto 18px;mask-image:linear-gradient(#000 94%,transparent);-webkit-mask-image:linear-gradient(#000 94%,transparent)}
+.invitation-opening-divider{display:block;width:210px;max-width:75%;height:auto;margin:0 auto 32px;opacity:.8}
+@media(max-width:600px){.wedding-couple-art.cover-couple-cutout{width:280px;height:420px}.invitation-opening-divider{width:176px;margin-bottom:27px}}
+
+/* Align the names on their type baseline using crisp font outlines. */
+.heritage-cover .couple{align-items:baseline}.heritage-cover .couple [data-person]{display:inline-block;line-height:1}.heritage-cover .couple .amp{align-self:baseline}
+
+/* A centred blessing in the opening space, above the lotus rule. */
+.invitation-opening-ganesh{display:block;width:100px;height:123px;object-fit:contain;margin:-22px auto 22px;opacity:.92}
+@media(max-width:600px){.invitation-opening-ganesh{width:88px;height:109px;margin:-15px auto 20px}}
+
+/* Bring the opening blessing closer to the family dedication. */
+body.opened .cover{padding-bottom:10px}
+.printed-heritage .welcome{padding-top:40px}
+.invitation-opening-ganesh{margin:0 auto 12px}
+.invitation-opening-divider{margin-bottom:22px}
+@media(max-width:600px){.printed-heritage .welcome{padding-top:30px}.invitation-opening-ganesh{margin:0 auto 12px}.invitation-opening-divider{margin-bottom:20px}}
+
+/* A hinged paper turn, followed by a gentle reveal of the inner invitation. */
+.card-scene{position:relative;perspective:1800px;isolation:isolate}
+.card-scene:after{content:'';position:absolute;inset:0;z-index:-1;background:var(--wine) url('assets/reference-cover-restored.png') center bottom/300% auto;border:1px solid #d3b88b28;opacity:0;transition:opacity .35s;pointer-events:none}
+.turning-card .card-scene:after{opacity:.65}
+.heritage-cover .card-leaf.opening{animation:invitation-page-turn 1.2s cubic-bezier(.4,.05,.25,1) both;transition:none;transform-origin:0 50%;background:var(--wine) url('assets/reference-cover-restored.png') center bottom/300% auto;box-shadow:12px 0 35px #17050d44;will-change:transform}
+@keyframes invitation-page-turn{0%{transform:rotateY(0deg);opacity:1;filter:brightness(1)}35%{opacity:1;filter:brightness(.9)}70%{opacity:.95;filter:brightness(.68)}100%{transform:rotateY(-155deg);opacity:0;filter:brightness(.65)}}
+.page-arrival{animation:invitation-page-arrival .55s ease-out both}
+@keyframes invitation-page-arrival{from{opacity:0}to{opacity:1}}
+/* Dates receive a restrained gold wash and fine rules. */
+.invitation-date-highlight{width:fit-content;max-width:100%;margin:0 auto 30px;padding:13px 24px;border:1px solid #d3b88b40;border-radius:7px;background:linear-gradient(120deg,#d3b88b0d,#d3b88b04);box-shadow:0 0 24px #d3b88b04}
+.invitation-date-highlight .invitation-date{font-size:27px;color:#efd5a5}
+.invitation-date-highlight .invitation-gregorian{color:#e5cda9}
+.printed-heritage .event-date{width:fit-content;max-width:100%;margin:18px auto 32px;padding:10px 18px;border-block:1px solid #d3b88b35;background:linear-gradient(90deg,transparent,#d3b88b0b,transparent)}
+/* Keep the closing blessing close to the family names and closing words. */
+.printed-heritage .families{padding-bottom:24px}
+.printed-heritage footer{padding-top:20px!important}
+.footer-ganesh{margin-bottom:8px}
+@media(max-width:600px){.invitation-date-highlight{padding:11px 18px}.invitation-date-highlight .invitation-date{font-size:25px}.printed-heritage .event-date{padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){.heritage-cover .card-leaf.opening{animation:none;transition:none;transform:none;opacity:0}.page-arrival{animation:none}.card-scene:after{transition:none}}
+
+/* A rolling lower-right corner replaces the rigid hinged opening. */
+.heritage-cover .card-leaf.opening{animation:none;transform:none;transform-origin:100% 100%;opacity:1;filter:none;box-shadow:none;will-change:clip-path}
+.page-curl-layer{position:absolute;top:0;left:0;z-index:5;overflow:visible;pointer-events:none;max-width:none}
+.curl-paper{stroke:#d3b88b44;stroke-width:.7;stroke-linejoin:round}
+.curl-shadow{fill:none;stroke:#160510;stroke-linecap:round;opacity:.32;filter:blur(10px)}
+.curl-crease{fill:none;stroke:#edcf9c;stroke-width:1;opacity:.38}
+@media(prefers-reduced-motion:reduce){.page-curl-layer{display:none}.heritage-cover .card-leaf.opening{opacity:0;will-change:auto}}
+
+/* A brief, dismissible scroll reminder after opening the inner invitation. */
+.scroll-cue{position:fixed;left:50%;bottom:26px;transform:translate(-50%,7px);z-index:42;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 15px 6px;max-width:190px;border:1px solid #d3b88b25;border-radius:22px;background:#3e0d22f5;box-shadow:0 3px 16px #20071233;color:#e3c999;font:400 13px/1.4 var(--sans);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .4s ease;text-align:center}
+.scroll-cue[hidden]{display:none}
+.scroll-cue.is-visible{opacity:.92;transform:translate(-50%,0);pointer-events:auto}
+.scroll-cue svg{flex:none}
+.scroll-cue.is-visible svg{animation:scroll-cue-bounce 2s ease-in-out .3s 3}
+.scroll-cue:hover{color:#f1dcb5}
+.scroll-cue:focus-visible{outline:1px solid var(--gold);outline-offset:3px}
+@keyframes scroll-cue-bounce{0%,40%,100%{transform:translateY(0)}20%{transform:translateY(5px)}30%{transform:translateY(2px)}}
+@media(max-width:600px){.scroll-cue{bottom:72px;font-size:12px;padding-inline:13px}}
+@media(prefers-reduced-motion:reduce){.scroll-cue{transition:none;transform:translateX(-50%)}.scroll-cue.is-visible svg{animation:none}}
+@media print{.scroll-cue{display:none!important}}
